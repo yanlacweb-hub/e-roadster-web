@@ -1,8 +1,8 @@
 ---
-title: "Recharger sa voiture électrique à domicile"
+title: "Recharger sa voiture électrique à domicile : wallbox et aides 2026"
 postSlug: "comment-recharger-une-voiture-electrique-a-domicile-guide-complet"
 date: "2025-07-16T10:03:15"
-modified: "2026-09-05T09:00:00"
+modified: "2026-11-16T09:00:00"
 description: "Borne, prise, coûts, aides : découvrez comment recharger facilement votre voiture électrique à la maison, en toute sécurité et au meilleur prix."
 category: "voiture-electrique"
 categories: ["voiture-electrique"]
