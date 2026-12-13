@@ -6,6 +6,8 @@ modified: "2026-12-05T09:00:00"
 description: "Le vrai prix des voitures électriques pas chères en 2026, après prime CEE et pas le tarif catalogue affiché : Dacia Spring, Twingo, ë-C3, T03 comparées."
 category: "voiture-electrique"
 categories: ["voiture-electrique"]
+image: "/wp-content/uploads/2026/09/comparatif-voitures-electriques-featured.jpg"
+imageAlt: "Plusieurs voitures électriques citadines alignées pour un comparatif de prix"
 author: "Léa Moreau"
 ---
 <p><!--more--></p>

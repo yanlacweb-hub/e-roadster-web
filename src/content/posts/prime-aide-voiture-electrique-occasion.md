@@ -6,6 +6,8 @@ modified: "2026-11-15T09:00:00"
 description: "Une aide existe depuis septembre 2026 pour l'achat d'une voiture électrique d'occasion : conditions, montant réel et comment l'obtenir."
 category: "voiture-electrique"
 categories: ["voiture-electrique"]
+image: "/wp-content/uploads/2026/09/acheter-voiture-electrique-occasion-featured.jpg"
+imageAlt: "Personne signant les papiers d'achat d'une voiture électrique d'occasion"
 author: "Léa Moreau"
 ---
 <p><!--more--></p>
