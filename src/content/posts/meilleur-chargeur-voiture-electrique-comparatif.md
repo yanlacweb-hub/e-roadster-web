@@ -11,7 +11,7 @@ author: "Gabriel Dubois"
 ---
 <p><!--more--></p>
 <div class="highlight-box">
-<p><strong>À retenir :</strong> il n'existe pas un seul "meilleur" chargeur, mais une famille adaptée à chaque profil et surtout à la puissance AC réellement acceptée par votre voiture. Pour un usage occasionnel sur prise classique, comptez <strong>250 à 450 €</strong> (Tesla Mobile Connector, Morec, Besen). Pour un usage régulier en triphasé 22 kW, comptez <strong>750 à 1 900 €</strong> (go-e Charger, NRGkick, Juice Booster 2) — mais vérifiez d'abord que votre véhicule en profite réellement. Un chargeur mobile sérieux doit intégrer une détection des défauts de courant continu (DC) conforme aux prescriptions du fabricant.</p>
+<p><strong>À retenir :</strong> il n'existe pas un seul "meilleur" chargeur, mais une famille adaptée à chaque profil et surtout à la puissance AC réellement acceptée par votre voiture. Pour un usage occasionnel sur prise classique, comptez <strong>250 à 450 €</strong> (Tesla Mobile Connector, Morec, Besen). Pour un usage régulier en triphasé 11 à 22 kW, comptez <strong>550 à 1 900 €</strong> (go-e Charger, NRGkick, Juice Booster 2) — mais vérifiez d'abord que votre véhicule en profite réellement. Un chargeur mobile sérieux doit intégrer une détection des défauts de courant continu (DC) conforme aux prescriptions du fabricant.</p>
 </div>
 <p>Vous cherchez un chargeur pour recharger votre voiture électrique sans faire poser une borne fixe ? Ce comparatif couvre les <strong>chargeurs mobiles/portables</strong> : un boîtier avec câble que vous transportez et branchez sur une prise existante, pas une wallbox murale fixée par un électricien.</p>
 
@@ -29,7 +29,7 @@ author: "Gabriel Dubois"
 </thead>
 <tbody>
 <tr><td>Entrée de gamme (prise domestique)</td><td>2,3 kW</td><td>Prise classique 230V existante</td><td>250 € - 350 €</td></tr>
-<tr><td>Monophasé renforcé</td><td>3,2 à 7,4 kW</td><td>Prise Green'Up ou équivalente (pose électricien)</td><td>250 € - 750 €</td></tr>
+<tr><td>Monophasé renforcé</td><td>3,2 à 7,4 kW</td><td>Prise Green'Up Access (~3,7 kW max) ou circuit monophasé renforcé dédié 32A pour le haut de la fourchette (pose électricien)</td><td>250 € - 750 €</td></tr>
 <tr><td>Triphasé 11 kW</td><td>11 kW</td><td>Alimentation triphasée, conformité à faire vérifier par un professionnel</td><td>550 € - 1 100 €</td></tr>
 <tr><td>Triphasé 22 kW premium</td><td>22 kW</td><td>Alimentation triphasée renforcée, conformité à faire vérifier par un professionnel</td><td>1 000 € - 1 900 €</td></tr>
 </tbody>

@@ -45,10 +45,10 @@ author: "Gabriel Dubois"
 <li><strong>L'indice de protection (IP)</strong> : IP54 minimum pour une installation extérieure exposée aux intempéries</li>
 <li><strong>Le câble</strong> : attaché (plus pratique au quotidien) ou prise type 2 (plus universelle si vous changez de véhicule)</li>
 <li><strong>La connectivité</strong> : Wi-Fi ou Bluetooth pour programmer la recharge en heures creuses et suivre sa consommation depuis une application</li>
-<li><strong>Le pilotage à distance</strong> : les wallbox doivent être pilotables pour rester éligibles aux aides existantes — un point à vérifier sur la fiche produit exacte</li>
+<li><strong>Le pilotage à distance</strong> : utile pour programmer la recharge en heures creuses et suivre sa consommation, mais ce n'est plus une condition d'éligibilité aux aides depuis la fin du crédit d'impôt (voir plus bas) — un point à vérifier sur la fiche produit exacte si cette fonction vous intéresse pour d'autres raisons</li>
 <li><strong>Le délestage ou la gestion de puissance</strong> : utile si votre abonnement électrique est déjà sollicité par d'autres équipements (chauffage, pompe à chaleur)</li>
 </ul>
-<p>Ces critères pèsent autant que la puissance dans le choix final, car ils déterminent le confort d'usage au quotidien et, pour certains, l'éligibilité aux aides fiscales.</p>
+<p>Ces critères pèsent autant que la puissance dans le choix final, car ils déterminent le confort d'usage au quotidien.</p>
 
 <h2>Quel budget prévoir : prix de la wallbox et de l'installation</h2>
 <p>Le budget total se compose de deux postes distincts, à demander séparément dans chaque devis : le matériel et la pose par un électricien qualifié IRVE. Plusieurs comparateurs de devis publiés en 2026 (ifautcharger.com, bornes-recharge.net, artisanpro.app) convergent vers des fourchettes proches, reprises ici comme <strong>estimations de marché</strong> — ce ne sont pas des tarifs réglementés, et seul un devis réel fait foi.</p>
@@ -58,9 +58,9 @@ author: "Gabriel Dubois"
 <tr><th>Puissance</th><th>Matériel seul</th><th>Pose seule</th><th>Budget total indicatif</th></tr>
 </thead>
 <tbody>
-<tr><td>7,4 kW monophasé</td><td>300 € - 1 200 €</td><td>500 € - 1 000 €</td><td>~1 000 € - 2 000 €</td></tr>
-<tr><td>11 kW triphasé</td><td>500 € - 1 500 €</td><td>700 € - 1 500 €</td><td>~1 500 € - 2 800 €</td></tr>
-<tr><td>22 kW triphasé</td><td>700 € - 2 500 €</td><td>900 € - 2 000 €</td><td>~2 000 € - 3 500 €</td></tr>
+<tr><td>7,4 kW monophasé</td><td>300 € - 1 200 €</td><td>500 € - 1 000 €</td><td>~800 € - 2 200 €</td></tr>
+<tr><td>11 kW triphasé</td><td>500 € - 1 500 €</td><td>700 € - 1 500 €</td><td>~1 200 € - 3 000 €</td></tr>
+<tr><td>22 kW triphasé</td><td>700 € - 2 500 €</td><td>900 € - 2 000 €</td><td>~1 600 € - 4 500 €</td></tr>
 </tbody>
 </table>
 <p>Le facteur qui fait le plus varier la facture n'est pas la marque de la wallbox mais la distance entre votre tableau électrique et l'emplacement choisi pour la borne. Un garage attenant avec un tableau proche reste le scénario le moins coûteux ; un garage détaché nécessitant une tranchée ou une remise aux normes du tableau peut faire grimper la facture de plusieurs centaines d'euros.</p>
