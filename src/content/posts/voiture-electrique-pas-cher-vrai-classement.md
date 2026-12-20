@@ -54,6 +54,7 @@ author: "Léa Moreau"
 <li>Demandez le <strong>prix après prime pour votre décile de revenu précis</strong>, pas la fourchette générale : l'écart entre le minimum et le maximum peut dépasser 3 000 € sur un même modèle.</li>
 </ul>
 <p>Envie de voir ces citadines face à des modèles plus polyvalents ou plus autonomes ? Notre <a href="https://e-roadster.fr/comparatif-voitures-electrique/">comparatif complet des voitures électriques par segment</a> couvre aussi les SUV et les familiales. Même méthode : le prix réel plutôt que le tarif d'appel.</p>
+<p>Autre piste pour personnaliser une citadine électrique pas chère sans perdre son bonus (les teintes gratuites restent souvent limitées au blanc et au noir) : notre <a href="https://e-roadster.fr/covering-voiture-electrique-prix-protection-personnalisation/">guide du covering voiture électrique</a> détaille les prix et les démarches pour changer d'apparence sans repeinture.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>Quelle est la voiture électrique neuve la moins chère en 2026 ?</h3>

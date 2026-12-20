@@ -75,5 +75,7 @@ imageAlt: "Clés de voiture et documents d'assurance pour un véhicule électriq
 
 <h3>Faut-il déclarer une batterie louée à son assureur ?</h3>
 <p>Oui. Si la batterie fait l'objet d'un contrat de location séparé, informez-en votre assureur auto : cela peut influer sur la valeur assurée du véhicule et sur les modalités d'indemnisation en cas de sinistre total, puisque vous ne possédez pas cet élément du véhicule au même titre que le reste.</p>
+<h3>Faut-il déclarer un covering (changement d'apparence) à son assureur ?</h3>
+<p>Recommandé, surtout pour un covering total : un changement d'apparence important peut être considéré comme une modification du véhicule selon votre contrat, et l'absence de déclaration peut compliquer une indemnisation en cas de sinistre touchant la carrosserie. Notre <a href="https://e-roadster.fr/covering-voiture-electrique-prix-protection-personnalisation/">guide complet sur le covering voiture électrique</a> détaille les prix et les démarches à connaître.</p>
 
 <p>Pour aller plus loin sur le budget global d'une électrique, au-delà de la seule assurance, consultez notre <a href="https://e-roadster.fr/combien-coute-une-voiture-electrique/">guide complet sur le coût d'une voiture électrique</a>, qui détaille aussi la recharge, l'entretien et les aides à l'achat.</p>
