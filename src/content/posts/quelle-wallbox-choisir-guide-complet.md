@@ -74,6 +74,8 @@ author: "Gabriel Dubois"
 <p>Au-delà de 3,7 kW, seul un électricien certifié IRVE a le droit légal d'installer une borne de recharge à domicile en France. Cette qualification, délivrée par des organismes comme Qualifelec, conditionne à la fois la conformité de votre installation et votre accès à la TVA réduite.</p>
 <p>Confier la pose à un professionnel non qualifié expose à un risque réel : non-conformité électrique, et perte de l'avantage fiscal. Une pose non conforme n'entraîne pas automatiquement un refus d'indemnisation en cas de sinistre : la garantie dépend du contrat et des circonstances précises. Conservez systématiquement la facture et le justificatif de qualification IRVE de l'installateur — c'est votre meilleure protection en cas de litige. Demandez aussi au moins deux ou trois devis détaillés avant de choisir, en vérifiant que chaque devis inclut la visite technique préalable, le câblage, la protection différentielle, et une facture détaillant les références des protections posées.</p>
 
+<p>Vous hésitez entre plusieurs marques précises ? Notre <a href="https://e-roadster.fr/comparatif-wallbox-2027-meilleurs-modeles/">comparatif des meilleures wallbox en 2027</a> détaille les modèles encore commercialisés, leurs prix réels et leurs garanties respectives.</p>
+
 <h2>Foire aux questions</h2>
 <h3>Faut-il forcément installer une wallbox pour recharger chez soi ?</h3>
 <p>Non, une prise renforcée type Green'Up (environ 3,2 kW) reste une option pour un petit rouleur avec un budget serré, mais elle recharge environ deux fois plus lentement qu'une wallbox 7,4 kW.</p>
